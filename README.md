@@ -5,10 +5,6 @@
 [![Email](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](lucasgoeten@gmail.com)
 
 
-
-![Lucas Goeten GitHub stats](https://github-readme-stats.vercel.app/api?username=lucasgoetengithub&show_icons=true&theme=transparent)
-
-
 ## About me
 Live in: Indaial - SC - Brazil
 Skills: Dev backend (Java) frontend (Angular, React)
