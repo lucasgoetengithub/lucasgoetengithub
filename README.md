@@ -7,7 +7,7 @@
 
 ## About me
 Live in: Indaial - SC - Brazil
-Skills: Dev backend (Java) frontend (Angular, React)
+Skills: Dev backend (Java, node, kotlin) frontend (Angular, React, vue)
 
 ## Tecnhnologies I have mastery of
 
